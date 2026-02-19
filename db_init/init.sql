@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS orderdb;
+
+USE orderdb;
+
+CREATE TABLE IF NOT EXISTS orders (
+    id VARCHAR(255) PRIMARY KEY,
+    customerId VARCHAR(255) NOT NULL,
+    productId VARCHAR(255) NOT NULL,
+    quantity INT NOT NULL,
+    status VARCHAR(50) NOT NULL
+);
